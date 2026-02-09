@@ -3,7 +3,7 @@
   <h2>puppy girl boy thing programmer</h2>
 
   <p>
-    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Genderfluidity_Pride-Flag.svg/2560px-Genderfluidity_Pride-Flag.svg.png" alt="Genderfluid Flag" width="40" height="25" />
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkmhfO71uhO14ouv5izo--8rL_cn2HyzA0kw&s" alt="Genderfluid Flag" width="40" height="25" />
     &nbsp;
     <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Omnisexuality_flag.svg" alt="Omnisexual Flag" width="40" height="25" />
   </p>
